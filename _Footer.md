@@ -7,7 +7,5 @@
     <br/>
     <br/>
     <br/>
-    <img src="https://raw.githubusercontent.com/wyattowalsh/basketball-db/main/utils/img/logo-wide-bg.svg"/>
-
   <br><br>
 </p>
