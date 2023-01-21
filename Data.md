@@ -13,6 +13,8 @@ Currently, the following endpoints are included in the database:
 - [TeamDetails](https://github.com/swar/nba_api/blob/master/docs/nba_api/stats/endpoints/teamdetails.md)
 - [BoxScoreSummaryV2](https://github.com/swar/nba_api/blob/master/docs/nba_api/stats/endpoints/boxscoresummaryv2.md)
 - [PlayByPlayV2](https://github.com/swar/nba_api/blob/master/docs/nba_api/stats/endpoints/playbyplayv2.md)
+- [DraftCombineStats](https://github.com/swar/nba_api/blob/master/docs/nba_api/stats/endpoints/draftcombinestats.md)
+- [DraftHistory](https://github.com/swar/nba_api/blob/master/docs/nba_api/stats/endpoints/drafthistory.md)
 
 ## Available Endpoints
 
