@@ -16,7 +16,7 @@ Currently, the following endpoints are included in the database:
 - [DraftCombineStats](https://github.com/swar/nba_api/blob/master/docs/nba_api/stats/endpoints/draftcombinestats.md)
 - [DraftHistory](https://github.com/swar/nba_api/blob/master/docs/nba_api/stats/endpoints/drafthistory.md)
 - [TeamInfoCommon](https://github.com/swar/nba_api/blob/master/docs/nba_api/stats/endpoints/teaminfocommon.md)
-
+- [PlayerGameLogs](https://github.com/swar/nba_api/blob/master/docs/nba_api/stats/endpoints/playergamelogs.md)
 
 ## Available Endpoints
 
